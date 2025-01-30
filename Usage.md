@@ -3,7 +3,7 @@
 **Detailed Instructions on How to Use the Project**
 
 1. **Accessing the Application**
-   - Once the application is running, open your web browser and navigate to `http://localhost: 5200` (or the port you specified).
+   - Once the application is running, open your web browser and navigate to `http://localhost: 5200` .
 
 2. **Admin Login**
    - Log in using your admin credentials. If this is your first time, ensure you have set up the authentication correctly in your `.env` file.
