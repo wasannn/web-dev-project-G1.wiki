@@ -13,7 +13,7 @@ The Wishlist Website provides a RESTful API for managing wishlist items. Below a
      ```json
      {
        "title": "Item Name",
-       "body": "Item Description"
+       "body": "Item Description",
        "link": "Item link"
      }
      ```
@@ -24,7 +24,7 @@ The Wishlist Website provides a RESTful API for managing wishlist items. Below a
      ```json
      {
        "title": "Item Name",
-       "body": "Item Description"
+       "body": "Item Description",
        "link": "Item link"
      }
      ```
