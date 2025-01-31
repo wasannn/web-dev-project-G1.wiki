@@ -61,8 +61,7 @@ The Wishlist Website provides a RESTful API for managing wishlist items. Below a
     {
          "title": "Eid gift",
         "body": "lego :) ",
-        "link": "https://lego.saudiblocks.com/saudi-en/hogwarts-castle-and-grounds-76419?gad_source=1&gclid=Cj0KCQiAhvK8BhDfARIsABsPy4iyAKlg_Jo0CUPTAhKXeWk6FPo-IrA6y8dCA_zsoZrYVxmiTD3-bJYaAkcnEALw_wcB",
-        "createdAt": "2025-01-31T09:56:54.140Z"
+        "link": "https://lego.saudiblocks.com/saudi-en/hogwarts-castle-and-grounds-76419?gad_source=1&gclid=Cj0KCQiAhvK8BhDfARIsABsPy4iyAKlg_Jo0CUPTAhKXeWk6FPo-IrA6y8dCA_zsoZrYVxmiTD3-bJYaAkcnEALw_wcB"
     }
     ```
   - **Response**:
