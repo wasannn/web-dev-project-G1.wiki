@@ -1,4 +1,4 @@
-### GitHub Wiki Structure for Wishlist Website
+### GitHub Wiki Structure for GIFT ME a Wishlist Website
 
 #### 1. Home Page
 
