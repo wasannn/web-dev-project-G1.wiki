@@ -4,10 +4,10 @@
 
 The Wishlist Website provides a RESTful API for managing wishlist items. Below are the key endpoints available:
 
-1. **GET /api/wishlist**
+1. **GET /api/posts**
    - Retrieve a list of all wishlist items.
 
-2. **POST /api/wishlist**
+2. **POST /api/posts**
    - Add a new item to the wishlist.
    - **Request Body**:
      ```json
@@ -17,7 +17,7 @@ The Wishlist Website provides a RESTful API for managing wishlist items. Below a
      }
      ```
 
-3. **PUT /api/wishlist/:id**
+3. **PUT /api/posts/:id**
    - Update an existing wishlist item by ID.
    - **Request Body**:
      ```json
@@ -27,59 +27,53 @@ The Wishlist Website provides a RESTful API for managing wishlist items. Below a
      }
      ```
 
-4. **DELETE /api/wishlist/:id**
+4. **DELETE /api/posts/:id**
    - Delete a wishlist item by ID.
 
 **Request and Response Examples**
 
-- **GET /api/wishlist**
+- **GET /api/posts**
   - **Request**:
     ```http
-    GET /api/wishlist
+    GET /api/post
     ```
   - **Response**:
     ```json
     [
-      {
-        "id": "1",
-        "name": "Item 1",
-        "description": "Description of Item 1"
-      },
-      {
-        "id": "2",
-        "name": "Item 2",
-        "description": "Description of Item 2"
-      }
+    {
+        "_id": "679c9e662a61ec663218aaba",
+        "title": "Eid gift",
+        "body": "lego :) ",
+        "link": "https://lego.saudiblocks.com/saudi-en/hogwarts-castle-and-grounds-76419?gad_source=1&gclid=Cj0KCQiAhvK8BhDfARIsABsPy4iyAKlg_Jo0CUPTAhKXeWk6FPo-IrA6y8dCA_zsoZrYVxmiTD3-bJYaAkcnEALw_wcB",
+        "createdAt": "2025-01-31T09:56:54.140Z",
+        "updatedAt": "2025-01-31T09:56:54.140Z",
+        "__v": 0
+    }
     ]
     ```
 
-- **POST /api/wishlist**
+- **POST /api/posts**
   - **Request**:
     ```http
-    POST /api/wishlist
+    POST /api/posts
     Content-Type: application/json
     
     {
-      "name": "New Item",
-      "description": "Description of the new item"
+         "title": "Eid gift",
+        "body": "lego :) ",
+        "link": "https://lego.saudiblocks.com/saudi-en/hogwarts-castle-and-grounds-76419?gad_source=1&gclid=Cj0KCQiAhvK8BhDfARIsABsPy4iyAKlg_Jo0CUPTAhKXeWk6FPo-IrA6y8dCA_zsoZrYVxmiTD3-bJYaAkcnEALw_wcB",
+        "createdAt": "2025-01-31T09:56:54.140Z"
     }
     ```
   - **Response**:
     ```json
-    {
-      "message": "Item added successfully",
-      "item": {
-        "id": "3",
-        "name": "New Item",
-        "description": "Description of the new item"
-      }
-    }
+    200 OK
     ```
 
 **Authentication and Error Handling**
 
 - **Authentication**:
-  - All API requests (except for login) require a valid JWT token. Include the token in the Authorization header:
+  - All API requests (except for login and GET) require a valid JWT token. Include the token in the Authorization header:
     ```http
     Authorization: Bearer <your_jwt_token>
     ```
