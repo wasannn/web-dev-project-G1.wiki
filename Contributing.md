@@ -1,6 +1,4 @@
 
-### 6. Contributing
-
 #### Guidelines for Contributing to the Project
 
 We welcome contributions to the Wishlist Website! To ensure a smooth collaboration, please follow these guidelines:
