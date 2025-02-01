@@ -1,9 +1,7 @@
-### 3. Usage
-
 **Detailed Instructions on How to Use the Project**
 
 1. **Accessing the Application**
-   - Once the application is running, open your web browser and navigate to `http://localhost: 5200` .
+   - Once the application is running, open your web browser and navigate to `http://localhost:3100` .
 
 2. **Admin Login**
    - Log in using your admin credentials. If this is your first time, ensure you have set up the registration from the code.
