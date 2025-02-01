@@ -2,7 +2,7 @@
 ## **Overview**  
 This project is a  web application built using Node.js, Express.js, MongoDB, and EJS. It has authentication, database interactions, and frontend rendering.  
 
----
+
 
 ## **Backend (Server-Side)**  
 The backend is built using Node.js and Express.js, ensuring a scalable and efficient server.  
@@ -17,7 +17,7 @@ The backend is built using Node.js and Express.js, ensuring a scalable and effic
 - **method-override** – Allows using `PUT` and `DELETE` methods in HTML forms.  
 - **dotenv** – Manages environment variables for security.  
 
----
+
 
 ## **Frontend (Client-Side)**  
 The frontend is built using HTML, CSS, JavaScript, and EJS templates for the user interface.  
