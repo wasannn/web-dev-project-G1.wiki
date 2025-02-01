@@ -26,19 +26,5 @@ We welcome contributions to the Wishlist Website! To ensure a smooth collaborati
 
 7. **Submit a Pull Request**: Go to the original repository and submit a pull request. Provide a clear description of your changes and why they should be merged.
 
-#### Code of Conduct
 
-To foster a welcoming and inclusive environment, we adhere to a code of conduct. By participating in this project, you agree to:
-
-- Be respectful and considerate to others.
-- Communicate openly and be willing to accept feedback.
-- Use inclusive language and avoid discrimination.
-- Report any unacceptable behavior to the project maintainers.
-
-#### How to Submit Issues and Pull Requests
-
-- **Submitting Issues**: If you encounter a bug or have a feature request, please open an issue in the GitHub repository. Provide as much detail as possible to help us understand the problem or suggestion.
-
-- **Submitting Pull Requests**: Follow the steps outlined in the contributing guidelines to submit a pull request. Ensure your code is well-documented and adheres to the project's style.
-
-Thank you for considering contributing to the Wishlist Website! Your contributions help us improve and grow the project.
+Thank you for considering contributing to the GIFT ME Website! Your contributions help us improve and grow the project.
