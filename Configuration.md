@@ -21,10 +21,10 @@ The Wishlist Website allows several configuration options that can be set in the
      ```
 
 3. **Port Number**
-   - Define the port on which the application will run (default is 3000).
+   - Define the port on which the application will run.
    - Example:
      ```
-     PORT=3000
+     PORT=5200
      ```
 
 **Examples of Configuration Files**
