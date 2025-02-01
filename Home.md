@@ -14,3 +14,5 @@
 - Secure handling of data with MongoDB.
 - Authentication using JSON Web Tokens (JWT) to restrict access.
 - Search for gifts.
+
+**Team Members (G1)**
