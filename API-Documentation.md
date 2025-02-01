@@ -1,4 +1,3 @@
-### 2. API Documentation
 
 **Overview of the API Endpoints**
 
