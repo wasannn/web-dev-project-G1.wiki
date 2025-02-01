@@ -1,4 +1,4 @@
-### 4. Configuration
+
 
 **Information on Configuration Options**
 
