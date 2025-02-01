@@ -31,4 +31,5 @@
 
 **Dependencies and Prerequisites**
 bcrypt connect-mongo cookie-parser dotenv ejs express express-ejs-layouts express-session jsonwebtoken method-override mongoose
+
 By following these steps, you will have the Wishlist Website running on your local machine.
