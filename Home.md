@@ -16,3 +16,6 @@
 - Search for gifts.
 
 **Team Members (G1)**
+- Madawee Alhathloul
+- Wasan Almansour
+- Nouf Alhomoud
