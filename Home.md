@@ -10,7 +10,7 @@
 - Ensure secure data storage and proper authentication for admin access.
 
 **Key Features**
-- Add, update, and delete wishlist items.
+- Add, update, and delete gifts.
 - Secure handling of data with MongoDB.
 - Authentication using JSON Web Tokens (JWT) to restrict access.
 - Search for gifts.
