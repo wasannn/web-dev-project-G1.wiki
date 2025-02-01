@@ -14,7 +14,7 @@ The backend is built using Node.js and Express.js, ensuring a scalable and effic
 - **JWT (JSON Web Token)** – Handles authentication and user sessions securely.  
 - **bcrypt** – Encrypts passwords for secure storage.  
 - **cookie-parser** – Middleware to parse cookies (used for JWT storage).  
-- **method-override** – Allows using `PUT` and `DELETE` methods in HTML forms.  
+- **method-override** – Allows using PUT and DELETE methods in HTML forms.  
 - **dotenv** – Manages environment variables for security.  
 
 
