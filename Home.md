@@ -1,6 +1,5 @@
 ### GitHub Wiki Structure for GIFT ME a Wishlist Website
 
-#### 1. Home Page
 
 **Introduction to the Project**
 - The Wishlist Website is a management tool designed for a single admin user to efficiently manage wishlist items.
@@ -13,3 +12,4 @@
 - Add, update, and delete wishlist items.
 - Secure handling of data with MongoDB.
 - Authentication using JSON Web Tokens (JWT) to restrict access.
+- Search for gifts.
