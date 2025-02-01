@@ -6,7 +6,7 @@
    - Once the application is running, open your web browser and navigate to `http://localhost: 5200` .
 
 2. **Admin Login**
-   - Log in using your admin credentials. If this is your first time, ensure you have set up the authentication correctly in your `.env` file.
+   - Log in using your admin credentials. If this is your first time, ensure you have set up the registration from the code.
 
 3. **Managing Wishlist Items**
    - **Add an Item**: 
@@ -20,9 +20,9 @@
 **Code Examples or Command-Line Usage**
 - For command-line interactions, you can use:
    ```bash
-   npm start  # To run the application
+   npm run dev  # To run the application
    ```
-- Example of adding an item via API (if applicable):
+- Example of adding an item via API:
    ```bash
    POST /api/wishlist
    {
@@ -31,9 +31,7 @@
    }
    ```
 
-**Screenshots or GIFs**
-- Consider including screenshots or GIFs to visually demonstrate the steps. For example:
-  - Screenshot of the login page.
-  - GIF showing the process of adding an item to the wishlist.
+**Screenshots**
 
-By following these instructions, users will be able to navigate and utilize the Wishlist Website effectively.
+![Screen Shot 2025-01-30 at 9 15 35 PM 2](https://github.com/user-attachments/assets/0c7ab4a9-06ff-4a6a-b382-b52802331793)
+
