@@ -26,8 +26,9 @@
    ```bash
    POST /api/wishlist
    {
-     "name": "New Item",
-     "description": "Description of the new item"
+     "title": "Item Name",
+     "body": "Item Description",
+     "link": "Item link"
    }
    ```
 
