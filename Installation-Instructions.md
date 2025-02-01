@@ -26,12 +26,9 @@
 5. **Run the Application**
    - Start the application with:
      ```bash
-     npm start
+     npm run dev
      ```
 
 **Dependencies and Prerequisites**
-- **Node.js**: Ensure you have Node.js installed (preferably the latest LTS version).
-- **MongoDB**: Have a MongoDB database set up and accessible.
-- **Express.js**: Automatically installed with the project dependencies.
-
+bcrypt connect-mongo cookie-parser dotenv ejs express express-ejs-layouts express-session jsonwebtoken method-override mongoose
 By following these steps, you will have the Wishlist Website running on your local machine.
